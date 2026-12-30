@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.paradoxliving.com.au/sitemap.xml

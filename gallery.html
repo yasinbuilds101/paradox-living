@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Story & Art: The Mental Health Art Exhibition | Paradox Living</title>
+  <meta name="description" content="The Take Time for Mental Health exhibition — eighteen mixed-media works by Giovanna Fera, each naming a mental-health theme. Shown at 111 Eagle Street, Brisbane.">
+  <link rel="canonical" href="https://www.paradoxliving.com.au/gallery.html">
+  <meta property="og:title" content="Story & Art: The Mental Health Art Exhibition | Paradox Living">
+  <meta property="og:description" content="The Take Time for Mental Health exhibition — eighteen mixed-media works by Giovanna Fera, each naming a mental-health theme. Shown at 111 Eagle Street, Brisbane.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.jpg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/page.css">
+  <style>
+    .gal-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: clamp(1.4rem, 3vw, 2.4rem);
+      max-width: 1360px;
+      margin-inline: auto;
+    }
+    .gal-tile__link { display: block; overflow: hidden; }
+    .gal-tile img {
+      width: 100%; aspect-ratio: 4 / 3; object-fit: cover;
+      transition: transform 0.5s var(--ease-out);
+    }
+    .gal-tile__link:hover img { transform: scale(1.04); }
+    .gal-tile figcaption { margin-top: 0.7rem; color: #cfd6d0; }
+    .gal-tile figcaption .medium, .gal-tile figcaption .dims { color: #aeb8b1; }
+    .gal-note { display: block; margin-top: 0.45em; font-style: italic; color: #c3ccc6; max-width: 52ch; }
+    .gal-section { padding-top: clamp(1.4rem, 3vw, 2.4rem); }
+    .lightbox { position: fixed; inset: 0; background: rgba(10,14,13,0.94); display: none; place-items: center; z-index: 90; padding: clamp(1rem, 4vw, 3rem); }
+    .lightbox.open { display: grid; }
+    .lightbox img { max-width: min(92vw, 1000px); max-height: 82vh; width: auto; }
+    .lightbox .lb-close { position: absolute; top: 1.1rem; right: 1.4rem; background: none; border: 0; color: var(--paper); font-size: 1.6rem; cursor: pointer; }
+    @media (max-width: 1024px) { .gal-grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .gal-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="index.html" class="site-header__logo" aria-label="Paradox Living — home">
+        <img src="assets/img/logo-header.webp" alt="Paradox Living logo — a hand-drawn bird forms the X of PARADOX" width="720" height="240">
+      </a>
+      <nav class="site-header__nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="art-psychotherapy.html">Art Psychotherapy</a>
+        <a href="children.html">For Children</a>
+        <a href="workshops.html">Workshops</a>
+        <a href="gallery.html" aria-current="page">Gallery</a>
+        <a href="books.html">Books</a>
+        <a href="about.html">About</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="site-header__cta">
+        <a class="btn" href="contact.html">Book a Session</a>
+      </div>
+      <button class="nav-toggle" aria-expanded="false" aria-label="Toggle menu" aria-controls="site-nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+<main>
+
+    <section class="page-hero wrap" aria-label="Art gallery">
+      <div class="page-hero__row" style="padding-top: clamp(2rem,4vw,3.4rem)">
+        <h1 class="page-hero__title">Story &amp; Art: Take Time for Mental Health
+          <small>An exhibition of works by Giovanna Fera — each painting gives a theme the mind carries a face, a room, a colour. First shown at 111 Eagle Street, Brisbane.</small>
+        </h1>
+      </div>
+    </section>
+
+    <section class="wrap section gal-section" aria-label="The works">
+      <div class="gal-grid">
+        <figure class="gal-tile reveal" id="take-time">
+          <a class="gal-tile__link" href="assets/art/take-time-cat.webp" data-lightbox><img src="assets/art/take-time-cat.webp" alt="Take Time — Take Time for Mental Health by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Take Time</b>
+            <span class="medium">Mixed media on canvas · 80 × 100 cm</span>
+            <span class="dims">Take Time for Mental Health</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d1" id="unveiled">
+          <a class="gal-tile__link" href="assets/art/unveiled-cat.webp" data-lightbox><img src="assets/art/unveiled-cat.webp" alt="Unveiled — Religious & institutional oppression by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Unveiled</b>
+            <span class="medium">Mixed media on canvas · 81 × 107 cm</span>
+            <span class="dims">Religious &amp; institutional oppression</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d2" id="the-pantry">
+          <a class="gal-tile__link" href="assets/art/the-pantry-cat.webp" data-lightbox><img src="assets/art/the-pantry-cat.webp" alt="The Pantry — Anorexia & body dysmorphic disorder by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Pantry</b>
+            <span class="medium">Mixed media · 76 × 90 cm</span>
+            <span class="dims">Anorexia &amp; body dysmorphic disorder</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d3" id="the-speech">
+          <a class="gal-tile__link" href="assets/art/the-speech-cat.webp" data-lightbox><img src="assets/art/the-speech-cat.webp" alt="The Speech — Male depression by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Speech</b>
+            <span class="medium">Mixed media · 80 × 100 cm</span>
+            <span class="dims">Male depression</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal" id="rainbow-ruby">
+          <a class="gal-tile__link" href="assets/art/rainbow-ruby-cat.webp" data-lightbox><img src="assets/art/rainbow-ruby-cat.webp" alt="Rainbow Ruby — Bottled-up emotions by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Rainbow Ruby</b>
+            <span class="medium">Acrylic on canvas · 60 × 90 cm</span>
+            <span class="dims">Bottled-up emotions</span>
+            <span class="gal-note">From Rainbow Ruby — the colours of her rainbow were slowly fading. Each emotion and feeling she placed in the bottle took the brilliance of another colour away.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d1" id="the-closet">
+          <a class="gal-tile__link" href="assets/art/the-closet-cat.webp" data-lightbox><img src="assets/art/the-closet-cat.webp" alt="The Closet — Sexuality & self-acceptance by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Closet</b>
+            <span class="medium">Mixed media on canvas · 60 × 90 cm</span>
+            <span class="dims">Sexuality &amp; self-acceptance</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d2" id="cell-634">
+          <a class="gal-tile__link" href="assets/art/cell-634-cat.webp" data-lightbox><img src="assets/art/cell-634-cat.webp" alt="Cell 634 — Toxic family by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Cell 634</b>
+            <span class="medium">Mixed media on canvas · 60 × 90 cm</span>
+            <span class="dims">Toxic family</span>
+            <span class="gal-note">From Cell 634 — Phil touched the smooth paper with the black ink on it; his ticket to a different life. He had worked harder than any lottery winner ever had.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d3" id="the-tiles">
+          <a class="gal-tile__link" href="assets/art/the-tiles-cat.webp" data-lightbox><img src="assets/art/the-tiles-cat.webp" alt="The Tiles — Depression in sport by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Tiles</b>
+            <span class="medium">Mixed media on canvas · 60 × 90 cm</span>
+            <span class="dims">Depression in sport</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal" id="submerged">
+          <a class="gal-tile__link" href="assets/art/submerged-cat.webp" data-lightbox><img src="assets/art/submerged-cat.webp" alt="Submerged — Compassion fatigue by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Submerged</b>
+            <span class="medium">Mixed media on canvas · 60 × 90 cm</span>
+            <span class="dims">Compassion fatigue</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d1" id="the-last-drop">
+          <a class="gal-tile__link" href="assets/art/the-last-drop-cat.webp" data-lightbox><img src="assets/art/the-last-drop-cat.webp" alt="The Last Drop — Climate-change anxiety by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Last Drop</b>
+            <span class="medium">Mixed media on canvas · 75 × 90 cm</span>
+            <span class="dims">Climate-change anxiety</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d2" id="the-pint">
+          <a class="gal-tile__link" href="assets/art/the-pint-cat.webp" data-lightbox><img src="assets/art/the-pint-cat.webp" alt="The Pint — Post-traumatic stress disorder by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Pint</b>
+            <span class="medium">Mixed media on canvas · 50 × 60 cm</span>
+            <span class="dims">Post-traumatic stress disorder</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d3" id="dior">
+          <a class="gal-tile__link" href="assets/art/dior-cat.webp" data-lightbox><img src="assets/art/dior-cat.webp" alt="Dior — Teenage suicide by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Dior</b>
+            <span class="medium">Mixed media on canvas · 60 × 90 cm</span>
+            <span class="dims">Teenage suicide</span>
+            <span class="gal-note">From Dior — Dior touched her pink and lilac organza dress; it was smooth and light — lighter than it had ever felt. In fact, it felt as if it weren’t on her at all.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal" id="tom">
+          <a class="gal-tile__link" href="assets/art/tom-cat.webp" data-lightbox><img src="assets/art/tom-cat.webp" alt="Tom — Domestic violence by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Tom</b>
+            <span class="medium">Mixed media on canvas · 45 × 90 cm</span>
+            <span class="dims">Domestic violence</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d1" id="the-brooklyns">
+          <a class="gal-tile__link" href="assets/art/the-brooklyns-cat.webp" data-lightbox><img src="assets/art/the-brooklyns-cat.webp" alt="The Brooklyns — Bullying by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>The Brooklyns</b>
+            <span class="medium">Mixed media on canvas · 45 × 90 cm</span>
+            <span class="dims">Bullying</span>
+            <span class="gal-note">From The Brooklyns — “You won’t crush me!!”</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d2" id="beautifully-different">
+          <a class="gal-tile__link" href="assets/art/beautifully-different-cat.webp" data-lightbox><img src="assets/art/beautifully-different-cat.webp" alt="Beautifully Different — Physical & mental disability by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Beautifully Different</b>
+            <span class="medium">Mixed media on canvas · 50 × 100 cm</span>
+            <span class="dims">Physical &amp; mental disability</span>
+            <span class="gal-note">From Beautifully Different — we are all lines, imperfect and beautifully different, surrounded by something we cannot make sense of.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d3" id="words">
+          <a class="gal-tile__link" href="assets/art/words-cat.webp" data-lightbox><img src="assets/art/words-cat.webp" alt="Words — Tourette syndrome by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Words</b>
+            <span class="medium">Mixed media on canvas · 50 × 75 cm</span>
+            <span class="dims">Tourette syndrome</span>
+            
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal" id="amy-hippo-ukraine">
+          <a class="gal-tile__link" href="assets/art/amy-hippo-ukraine-cat.webp" data-lightbox><img src="assets/art/amy-hippo-ukraine-cat.webp" alt="Amy, Hippo &amp; the War in Ukraine — Learning difficulties & trauma by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Amy, Hippo &amp; the War in Ukraine</b>
+            <span class="medium">Mixed media on canvas · 50 × 70 cm</span>
+            <span class="dims">Learning difficulties &amp; trauma</span>
+            <span class="gal-note">The Amygdala, the Hippocampus and learning difficulties in childhood — told through Dasha, sitting in a bunker as war reaches her city.</span>
+          </figcaption>
+        </figure>
+        <figure class="gal-tile reveal--d1" id="mermen-mermaids">
+          <a class="gal-tile__link" href="assets/art/mermen-mermaids-cat.webp" data-lightbox><img src="assets/art/mermen-mermaids-cat.webp" alt="Mermaid &amp; Mermen Rescue Team — Exploring our subconscious mind by Giovanna Fera" loading="lazy" width="800" height="600"></a>
+          <figcaption class="caption"><b>Mermaid &amp; Mermen Rescue Team</b>
+            <span class="medium">Acrylic on canvas · 75 × 90 cm</span>
+            <span class="dims">Exploring our subconscious mind</span>
+            <span class="gal-note">The rescue team from the Flow Tales universe — three fairies who answer calls from the subconscious deep.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Artwork preview">
+      <button class="lb-close" aria-label="Close preview">✕</button>
+      <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="Artwork preview">
+    </div>
+
+    <section class="on-rust band" aria-label="Art and story">
+      <div class="wrap band__inner">
+        <div>
+          <h2 class="band__title">Every work begins as a story.</h2>
+          <p>Many of these paintings grew out of the characters in Giovanna’s books — Dior, Ruby, Phil, the Brooklyns — young people carrying weight they shouldn’t have to. The story says what the paint shows. Read them in <a href="books.html">the books</a> or ask about <a href="contact.html">seeing a work in person</a>.</p>
+        </div>
+        <div>
+          <a class="btn" href="books.html">Explore the Books</a>
+        </div>
+      </div>
+    </section>
+
+</main>
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <div class="site-footer__brand">
+        <a href="index.html" class="site-footer__logo">
+          <img src="assets/img/logo-footer.webp" alt="Paradox Living — the art of living" loading="lazy" width="1000" height="333">
+        </a>
+        <p class="small">Where science — psychology &amp; art — ask each other questions. Art psychotherapy, creative workshops and wellbeing programs by Giovanna Fera.</p>
+      </div>
+      <div>
+        <h3>Services</h3>
+        <ul>
+          <li><a href="art-psychotherapy.html">Art Psychotherapy for Adults</a></li>
+          <li><a href="children.html">Art Psychotherapy for Children</a></li>
+          <li><a href="workshops.html">Workshops &amp; Courses</a></li>
+          <li><a href="workshops.html#workplace">Workplace &amp; School Programs</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="gallery.html">Art Gallery</a></li>
+          <li><a href="books.html">Books</a></li>
+          <li><a href="about.html">About Giovanna</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__meta">
+      <span>© 2026 Paradox Living · Paddington, Brisbane QLD</span>
+      <span><a href="mailto:info@paradoxliving.com.au">info@paradoxliving.com.au</a></span>
+    </div>
+  </footer>
+  <script src="js/main.js" defer></script>
+  <script defer>
+    (function () {
+      var lb = document.getElementById('lightbox');
+      var img = lb.querySelector('img');
+      document.querySelectorAll('a[data-lightbox]').forEach(function (a) {
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          img.src = a.href;
+          img.alt = a.querySelector('img').alt;
+          lb.classList.add('open');
+        });
+      });
+      lb.addEventListener('click', function () { lb.classList.remove('open'); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') lb.classList.remove('open'); });
+    })();
+  </script>
+</body>
+</html>

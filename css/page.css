@@ -1,0 +1,124 @@
+/* Interior pages — shared "page" composition (art-psychotherapy, children, workshops, contact, gallery, books, about, blog) */
+
+/* page hero: slim banner + title on the axis */
+.page-hero { padding-top: clamp(1rem, 2.5vw, 2rem); }
+.page-hero__band { margin-inline: var(--margin); overflow: hidden; }
+.page-hero__band img { width: 100%; }
+.page-hero__row {
+  max-width: 1360px;
+  margin-inline: auto;
+  padding-block: clamp(1.8rem, 4vw, 3.2rem) clamp(2rem, 4vw, 3.4rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(1.5rem, 4vw, 4rem);
+  align-items: end;
+}
+.page-hero__title { font-size: clamp(2.4rem, 1.2rem + 4.4vw, 4.6rem); max-width: 15ch; }
+.page-hero__title small {
+  display: block;
+  font-family: 'Spectral', Georgia, serif;
+  font-size: 0.42em;
+  font-weight: 400;
+  letter-spacing: 0;
+  margin-top: 0.6em;
+  color: var(--muted);
+  max-width: 34ch;
+  line-height: 1.4;
+}
+.on-paper .page-hero__title small { color: var(--muted-dark); }
+
+/* facts strip */
+.facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: clamp(1rem, 3vw, 3rem);
+  padding-block: 1.1rem;
+  border-top: 1px solid rgba(244, 239, 230, 0.14);
+  border-bottom: 1px solid rgba(244, 239, 230, 0.14);
+}
+.on-paper .facts { border-color: rgba(23, 32, 31, 0.16); }
+.facts div { min-width: 9rem; }
+.facts dt { font-size: 0.78rem; text-transform: none; letter-spacing: 0.02em; color: var(--muted); margin-bottom: 0.15rem; }
+.on-paper .facts dt { color: var(--muted-dark); }
+.facts dd { font-family: 'Fraunces', Georgia, serif; font-weight: 600; font-size: 1.08rem; }
+
+/* generic split section */
+.split {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: center;
+  max-width: 1360px;
+  margin-inline: auto;
+}
+.split__media img { width: 100%; }
+.split__media .caption { margin-top: 0.9rem; }
+.split__text h2 { margin-bottom: 1.1rem; }
+.split__text p { margin-bottom: 1rem; }
+.split__text .btn { margin-top: 0.6rem; }
+
+/* steps (what happens next) */
+.steps { counter-reset: step; list-style: none; padding-left: 0; }
+.steps li {
+  position: relative;
+  padding-left: 3.2rem;
+  margin-bottom: 1.6rem;
+  max-width: 52ch;
+}
+.steps li::before {
+  counter-increment: step;
+  content: counter(step);
+  position: absolute;
+  left: 0;
+  top: -0.18em;
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: 2.1rem;
+  font-weight: 600;
+  color: var(--accent);
+  line-height: 1;
+}
+.steps b { font-family: 'Fraunces', Georgia, serif; font-weight: 600; }
+
+/* artwork feature block */
+.feature-art { padding-block: clamp(4rem, 8vw, 7rem); }
+.feature-art__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  gap: clamp(2rem, 6vw, 5rem);
+  align-items: center;
+  max-width: 1360px;
+  margin-inline: auto;
+}
+.feature-art__figure img { width: 100%; max-width: 460px; }
+.feature-art__figure figcaption { margin-top: 0.9rem; }
+.feature-art__quote {
+  font-family: 'Fraunces', Georgia, serif;
+  font-size: clamp(1.5rem, 1.1rem + 1.6vw, 2.4rem);
+  line-height: 1.18;
+  max-width: 26ch;
+  font-weight: 500;
+  margin-bottom: 1.2rem;
+  text-wrap: balance;
+}
+.feature-art__cite { font-size: var(--step-small); display: block; margin-bottom: 1.4rem; }
+
+/* full-bleed band for CTAs */
+.band { padding-block: clamp(3.6rem, 7vw, 6rem); }
+.band__inner {
+  max-width: 1360px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+.band__title { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.2rem); margin-bottom: 0.9rem; max-width: 18ch; }
+.band__inner p { max-width: 46ch; margin-bottom: 1.4rem; }
+
+/* responsive */
+@media (max-width: 880px) {
+  .page-hero__row { grid-template-columns: 1fr; gap: 1.2rem; }
+  .split, .band__inner, .feature-art__inner { grid-template-columns: 1fr; }
+  .split__media { order: -1; }
+  .facts { gap: 1.1rem 2rem; }
+}
